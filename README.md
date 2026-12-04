@@ -64,7 +64,8 @@ scale as 1:0.5 and save the file.
 
 
 ## OUTPUT:
-<img width="717" height="606" alt="Screenshot 2026-12-04 114338" src="https://github.com/user-attachments/assets/fdb94666-5530-4f26-8c85-8fb154c77532" />
+<img width="1103" height="707" alt="Screenshot 2026-11-17 180621" src="https://github.com/user-attachments/assets/7bd2d3b0-3e73-4419-b1fe-1c0189295d5a" />
+
 <img width="1015" height="715" alt="edm drawing" src="https://github.com/user-attachments/assets/eea35a6c-64ff-4727-a279-d907e1ce526f" />
 
 ## RESULT:
